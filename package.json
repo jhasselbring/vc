@@ -19,5 +19,13 @@
   "dependencies": {
     "chalk": "^5.4.1",
     "minimist": "^1.2.8"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jhasselbring/vc.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jhasselbring/vc/issues"
+  },
+  "homepage": "https://github.com/jhasselbring/vc#readme"
 }

@@ -1,0 +1,23 @@
+{
+  "name": "@tb.p/vc",
+  "version": "3.1.2",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "vc": "./index.js"
+  },
+  "scripts": {
+    "publish": "npm publish --access public",
+    "patch": "git add . && git commit -m patch-update && git push && npm version patch && npm publish --access public",
+    "minor": "git add . && git commit -m minor-update && git push && npm version minor && npm publish --access public",
+    "major": "git add . && git commit -m major-update && git push && npm version major && npm publish --access public"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "chalk": "^5.4.1",
+    "minimist": "^1.2.8"
+  }
+}
